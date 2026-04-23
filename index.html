@@ -1,0 +1,29 @@
+
+---
+
+## 🔧 **Step 2: Initialize Git and Push to GitHub**
+
+### **Open Terminal/Command Prompt**
+
+```bash
+# 1. Navigate to your backend folder
+cd path/to/hopefund-backend
+
+# 2. Initialize Git repository
+git init
+
+# 3. Add all files
+git add .
+
+# 4. Create first commit
+git commit -m "Initial commit: HopeFund backend with Express and MongoDB"
+
+# 5. Create GitHub repository (via website or CLI)
+# Option A: Using GitHub CLI (if installed)
+gh repo create hopefund-backend --public --source=. --remote=origin --push
+
+# Option B: Manual (create repo on GitHub.com first)
+# Then connect:
+git remote add origin https://github.com/YOUR_USERNAME/hopefund-backend.git
+git branch -M main
+git push -u origin main
